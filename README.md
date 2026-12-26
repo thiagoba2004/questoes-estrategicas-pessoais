@@ -11,7 +11,7 @@ Investiga a capacidade situada de agir, a relação entre valores, compromissos 
 |---|---|---|
 | [Instruções da IA](10-governanca/vigente/INSTRUCOES.md) | Identidade, escopo e conduta; 7.955 caracteres com quebras de linha | Vigente, aprovado pelo titular em 2026-12-26 |
 | [Instruções integrais anteriores](10-governanca/histórico/INSTRUCOES-INTEGRAL-2026-12-26.md) | Versão substituída | Histórico |
-| [Documento fundador](00-documento-fundador/candidata/DOCUMENTO-FUNDADOR.md) | Reconstrução inicial da missão e dos eixos | Candidata; original indisponível |
+| [Documento fundador original](00-documento-fundador/vigente/DOCUMENTO-FUNDADOR.md) | Matriz intelectual e referência teórica primária | Constitutivo e vigente |
 | [Agenda de pesquisa](01-fundamentacao-teorica/AGENDA-DE-PESQUISA.md) | Programa de investigação | Não normativa |
 | [Política de governança](10-governanca/candidata/POLITICA-DE-GOVERNANCA-DOCUMENTAL.md) | Controle, aprovação, versão e publicação | Candidata |
 | [Histórico de mudanças](CHANGELOG.md) | Registro de eventos | Factual |
@@ -20,7 +20,7 @@ Investiga a capacidade situada de agir, a relação entre valores, compromissos 
 
 Cada família normativa contém candidata/, vigente/ e histórico/, conforme determinação do titular. Candidatas não alteram vigentes; promoção exige aprovação expressa. Versões anteriormente vigentes serão preservadas em histórico. Arquivos .gitkeep apenas materializam diretórios obrigatórios vazios.
 
-A estrutura cresce conforme necessidades comprovadas. O documento teórico original mencionado na constituição não estava acessível; a reconstrução candidata não o reproduz nem substitui. A versão compacta das instruções foi aprovada expressamente em 2026-12-26 e constitui a única referência normativa vigente da IA. A versão integral anterior permanece preservada no histórico, sem vigência.
+A estrutura cresce conforme necessidades comprovadas. O documento fundador original, fornecido pelo titular, está preservado integralmente em vigente/, como matriz intelectual e referência teórica primária. Sua condição constitutiva não implica que todas as interpretações ou proposições teóricas estejam demonstradas ou sejam imunes à crítica. A pasta candidata/ recebe apenas propostas explícitas de revisão; histórico/ recebe versões anteriormente vigentes e substituídas. A formulação provisória elaborada antes da recuperação do original foi retirada do acervo ativo, com rastreabilidade preservada nos commits anteriores. A versão compacta das instruções foi aprovada expressamente em 2026-12-26 e constitui a única referência normativa vigente da IA. A versão integral anterior permanece preservada no histórico, sem vigência.
 
 Este repositório público é destinado a materiais teóricos e institucionais publicáveis, não a relatos pessoais, dados sensíveis ou credenciais. A memória somente do Projeto depende da configuração própria do ChatGPT; o repositório não a habilita nem comprova.
 

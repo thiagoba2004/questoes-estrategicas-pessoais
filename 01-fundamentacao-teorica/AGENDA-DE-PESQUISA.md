@@ -1,6 +1,6 @@
 # Agenda inicial de investigação teórica
 
-Instrumento de trabalho não normativo, elaborado em 2026-12-26 a partir dos eixos e da missão aprovados. Não constitui revisão bibliográfica concluída nem adesão a qualquer corrente. As questões abaixo são problemas de investigação, não resultados demonstrados.
+Instrumento de trabalho não normativo, elaborado em 2026-12-26 a partir dos eixos e da missão aprovados e atualizado após a recuperação do [documento fundador original](../00-documento-fundador/vigente/DOCUMENTO-FUNDADOR.md), referência teórica primária. Não constitui revisão bibliográfica concluída nem adesão a qualquer corrente. As questões abaixo são problemas de investigação, não resultados demonstrados.
 
 ## Questões prioritárias
 
@@ -27,6 +27,6 @@ Comparar abordagens por clareza conceitual, consistência, alcance explicativo e
 
 ## Prioridade imediata
 
-Recuperar o documento teórico original, verificar proveniência, reconstruir argumentos e confrontar com o [documento fundador candidato](../00-documento-fundador/candidata/DOCUMENTO-FUNDADOR.md). Depois, iniciar revisão bibliográfica das distinções fundamentais.
+Reconstruir criticamente os argumentos do documento fundador original, preservando suas categorias de impulso ou urgência, meta tática, projeto de vida e questão estratégica pessoal; examinar os quatro diálogos teóricos, as patologias e limites do pensamento estratégico e os quatro princípios de arquitetura estratégica pessoal. Em seguida, verificar nas obras primárias as atribuições e interpretações presentes no documento, distinguir teses normativas de hipóteses descritivas e aprofundar as distinções fundamentais. Registrar convergências, tensões, objeções e lacunas sem modificar o texto fundador.
 
 Ainda não há bibliografia examinada ou estudos de caso validados a registrar. Novos diretórios de referências, estudos, modelagem ou publicações serão criados apenas quando houver material efetivo.

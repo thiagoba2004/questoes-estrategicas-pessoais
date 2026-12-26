@@ -12,6 +12,8 @@ Investiga a capacidade situada de agir, a relação entre valores, compromissos 
 | [Instruções da IA](10-governanca/vigente/INSTRUCOES.md) | Identidade, escopo e conduta; 7.955 caracteres com quebras de linha | Vigente, aprovado pelo titular em 2026-12-26 |
 | [Instruções integrais anteriores](10-governanca/histórico/INSTRUCOES-INTEGRAL-2026-12-26.md) | Versão substituída | Histórico |
 | [Documento fundador original](00-documento-fundador/vigente/DOCUMENTO-FUNDADOR.md) | Matriz intelectual e referência teórica primária | Constitutivo e vigente |
+| [Documento fundador — revisão R01](00-documento-fundador/candidata/DOCUMENTO-FUNDADOR-R01.md) | Proposta de aperfeiçoamento integral | Candidata, não vigente |
+| [Parecer crítico R01](00-documento-fundador/candidata/PARECER-REVISAO-R01.md) | Diagnóstico e rastreabilidade da revisão | Investigativo, não normativo |
 | [Agenda de pesquisa](01-fundamentacao-teorica/AGENDA-DE-PESQUISA.md) | Programa de investigação | Não normativa |
 | [Política de governança](10-governanca/candidata/POLITICA-DE-GOVERNANCA-DOCUMENTAL.md) | Controle, aprovação, versão e publicação | Candidata |
 | [Histórico de mudanças](CHANGELOG.md) | Registro de eventos | Factual |

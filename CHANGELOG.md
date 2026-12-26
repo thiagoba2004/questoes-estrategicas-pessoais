@@ -2,6 +2,13 @@
 
 Registro cronológico de eventos documentais efetivamente realizados. A publicação de uma proposta não constitui aprovação.
 
+## 2026-12-26 — Primeira revisão crítica candidata do documento fundador
+
+- Publicada [R01](00-documento-fundador/candidata/DOCUMENTO-FUNDADOR-R01.md), revisão integral não vigente, baseada no original do commit `69929675af0bc79c470d051823962aeaaccf4206`.
+- Publicado [parecer crítico](00-documento-fundador/candidata/PARECER-REVISAO-R01.md), com 18 pontos de diagnóstico, justificativas, fontes selecionadas, limites e questões abertas.
+- Mantidas candidata/, vigente/ e histórico/; preservado o caminho vigente/ já adotado. Removido apenas o marcador técnico da pasta candidata agora ocupada.
+- Original vigente, instruções e demais normas preservados; nenhuma promoção, aprovação ou alteração de vigência realizada. README atualizado.
+
 ## 2026-12-26 — Restabelecimento do documento fundador original
 
 - Por determinação do titular, corrigida a classificação documental da matriz intelectual do Projeto.

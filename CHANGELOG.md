@@ -2,6 +2,13 @@
 
 Registro cronológico de eventos documentais efetivamente realizados. A publicação de uma proposta não constitui aprovação.
 
+## 2026-12-26 — Revisão candidata R02 após auditorias
+
+- O titular autorizou a execução do plano R02 com os seis ajustes da nota de auditoria nº 3; autorização não constitui aprovação normativa da R02.
+- Publicados [R02](00-documento-fundador/candidata/DOCUMENTO-FUNDADOR-R02.md), [justificativa técnica](00-documento-fundador/candidata/JUSTIFICATIVA-REVISAO-R02.md) e [matriz](00-documento-fundador/candidata/MATRIZ-TRATAMENTO-DE-ACHADOS-R02.md) dos 31 achados. Registradas origens das contribuições, conflitos de independência, limitações bibliográficas e pendências.
+- Original vigente, R01, parecer R01, instruções, agenda e política candidata preservados. Nenhum achado encerrado, nenhuma aprovação normativa, nenhuma alteração de configuração do repositório ou publicação integral das auditorias.
+- README atualizado. Base da revisão: commit `43ddc375116d1d7f99c6b26025e863f15be4b664`.
+
 ## 2026-12-26 — Primeira revisão crítica candidata do documento fundador
 
 - Publicada [R01](00-documento-fundador/candidata/DOCUMENTO-FUNDADOR-R01.md), revisão integral não vigente, baseada no original do commit `69929675af0bc79c470d051823962aeaaccf4206`.
